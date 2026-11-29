@@ -1,7 +1,7 @@
 # Happenings
 
 <!-- site-summary:start -->
-<!-- This section is this project's card on https://mendus59.github.io and is copied there daily.
+<!-- This section is this project's card on https://patmendus.com and is copied there daily.
      Keep it true of what's on main: one plain-text summary line (max 160 characters), then 1-6 short bullets.
      See CLAUDE.md ("Site summary"). -->
 One calendar for the events at the small businesses and venues you love.
@@ -61,7 +61,7 @@ US location (e.g. `us-west1`). Stay on the free Spark plan.
 
 **2. Firebase: turn on sign-in**
 *Build → Authentication* → **Get started** → *Sign-in method* → enable **Google** and
-**Email/Password**. Then *Settings → Authorized domains* → **Add domain** → `mendus59.github.io`.
+**Email/Password**. Then *Settings → Authorized domains* → **Add domain** → `patmendus.com`.
 
 **3. Firebase: create a service account key for the scraper**
 ⚙️ *Project settings → Service accounts* → **Generate new private key**. A JSON file downloads.
@@ -79,7 +79,7 @@ Repo → *Settings → Pages* → *Build and deployment* → Source: **GitHub Ac
 again whenever that file changes. (The scraper's service account can't publish rules on its own,
 so this stays a manual step.)
 
-After merging to `main`, the app is live at **https://mendus59.github.io/Happenings/**. To get
+After merging to `main`, the app is live at **https://patmendus.com/Happenings/**. To get
 events right away instead of waiting for the hourly run: *Actions → Sync venue events → Run
 workflow*.
 
